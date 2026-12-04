@@ -173,3 +173,40 @@ footer {
   display: grid;
   gap: 0.3rem;
 }
+
+.kart button,
+.basvuracak-ogesi button {
+  background-color: var(--ana);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 0.85rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kart button:hover,
+.basvuracak-ogesi button:hover {
+  background-color: var(--ana-koyu);
+}
+
+#basvuracaklarim {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.basvuracak-ogesi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--zemin);
+  border: 1px solid var(--sinir);
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+}
