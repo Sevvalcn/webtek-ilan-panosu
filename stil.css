@@ -132,3 +132,32 @@ footer {
   padding: 1.25rem;
   color: var(--ikincil-metin);
 }
+
+#ilanlar {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+#ilanlar > li {
+  background-color: var(--zemin);
+  border: 1px solid var(--sinir);
+  border-radius: 8px;
+  padding: 1rem;
+  min-height: 120px;
+}
+
+@media (min-width: 768px) {
+  #ilanlar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  #ilanlar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
