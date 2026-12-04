@@ -23,6 +23,30 @@
       <section id="ilanlar-bolumu" aria-labelledby="ilanlar-baslik">
         <h2 id="ilanlar-baslik">İlanlar</h2>
         <p id="durum" role="status"></p>
+
+        <div class="filtre-alani">
+          <div>
+            <label for="alan">Alan</label>
+            <select id="alan" name="alan">
+              <option value="">Tüm alanlar</option>
+              <option value="on-yuz">Ön yüz</option>
+              <option value="arka-uc">Arka uç</option>
+              <option value="veri">Veri</option>
+              <option value="sistem">Sistem</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="arama">Ara</label>
+            <input
+              id="arama"
+              name="arama"
+              type="search"
+              placeholder="Pozisyon veya firma ara..."
+            />
+          </div>
+        </div>
+
         <ul id="ilanlar"></ul>
       </section>
 

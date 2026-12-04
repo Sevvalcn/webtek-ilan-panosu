@@ -161,3 +161,15 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+.filtre-alani {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filtre-alani > div {
+  display: grid;
+  gap: 0.3rem;
+}
