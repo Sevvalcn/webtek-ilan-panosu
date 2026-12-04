@@ -1,0 +1,134 @@
+:root {
+  --ton: 70;
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-koyu: hsl(var(--ton) 65% 24%);
+  --ana-acik: hsl(var(--ton) 55% 95%);
+  --sinir: hsl(var(--ton) 25% 82%);
+  --zemin: hsl(var(--ton) 30% 98%);
+  --kart: #ffffff;
+  --metin: #1f2421;
+  --ikincil-metin: #525c56;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--zemin);
+  color: var(--metin);
+  line-height: 1.5;
+}
+
+header {
+  background-color: var(--kart);
+  border-bottom: 2px solid var(--ana);
+  padding: 1rem 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+  color: var(--ana);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: var(--ana-koyu);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: grid;
+  gap: 2rem;
+}
+
+section {
+  background-color: var(--kart);
+  border: 1px solid var(--sinir);
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+section h2 {
+  margin-top: 0;
+  color: var(--ana);
+}
+
+#durum {
+  background-color: var(--ana-acik);
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+}
+
+form {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 520px;
+}
+
+form > div {
+  display: grid;
+  gap: 0.35rem;
+}
+
+form > div:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 500;
+}
+
+input,
+select {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--sinir);
+  border-radius: 6px;
+  font: inherit;
+}
+
+button[type="submit"] {
+  justify-self: start;
+  background-color: var(--ana);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1.15rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--ana-koyu);
+}
+
+#basvuru-ileti {
+  font-weight: 600;
+  color: var(--ana-koyu);
+}
+
+footer {
+  text-align: center;
+  padding: 1.25rem;
+  color: var(--ikincil-metin);
+}
