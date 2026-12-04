@@ -23,14 +23,15 @@ body {
 }
 
 header {
-  background-color: var(--kart);
-  border-bottom: 2px solid var(--ana);
-  padding: 1rem 1.5rem;
+  background-color: var(--ana);
+  color: #ffffff;
+  border-bottom: none;
+  padding: 1.25rem 1.5rem;
 }
 
 header h1 {
   margin: 0 0 0.5rem;
-  color: var(--ana);
+  color: #ffffff;
 }
 
 nav ul {
@@ -42,8 +43,8 @@ nav ul {
 }
 
 nav a {
-  color: var(--ana-koyu);
-  font-weight: 600;
+  color: #ffffff;
+  font-weight: 500;
   text-decoration: none;
 }
 
