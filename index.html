@@ -6,6 +6,30 @@
     <title>Staj ve İş İlanı Panosu</title>
   </head>
   <body>
-    <h1>Staj ve İş İlanı Panosu</h1>
+    <header>
+      <h1>Staj ve İş İlanı Panosu</h1>
+      <nav aria-label="Ana menü">
+        <ul>
+          <li><a href="#ilanlar-bolumu">İlanlar</a></li>
+          <li><a href="#basvuru-bolumu">Başvuru</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="ilanlar-bolumu" aria-labelledby="ilanlar-baslik">
+        <h2 id="ilanlar-baslik">İlanlar</h2>
+        <p id="durum" role="status"></p>
+        <ul id="ilanlar"></ul>
+      </section>
+
+      <section id="basvuru-bolumu" aria-labelledby="basvuru-baslik">
+        <h2 id="basvuru-baslik">Başvuru</h2>
+      </section>
+    </main>
+
+    <footer>
+      <p>Şevval — 2026</p>
+    </footer>
   </body>
 </html>
